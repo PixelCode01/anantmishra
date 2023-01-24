@@ -9,7 +9,9 @@ pip install anantmishra
 
 # Usage
 import anant
+
 anant.about()
+
 anant.calculate(5,11,"add")
 
 
