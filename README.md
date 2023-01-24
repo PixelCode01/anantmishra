@@ -7,7 +7,11 @@ A simple package for doing calculations.
 To install use pip:
 pip install anantmishra
 
-# API
+# Usage
+import anant
+anant.about()
+anant.calculate(5,11,"add")
+
 
 ### `calculate(x, y, operation)`
 
