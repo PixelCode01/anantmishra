@@ -4,10 +4,10 @@ A simple package for doing calculations.
 
 ## Installation
 
-To install Anant Mishra's Module, use pip:
+To install use pip:
 pip install anantmishra
 
-## API
+# API
 
 ### `calculate(x, y, operation)`
 
